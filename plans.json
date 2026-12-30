@@ -1,0 +1,144 @@
+{"Format":1,"Checked":"2026-12-30","Countries":[
+{"Code":"CA","RegionLabel":"Province","Regions":[
+{"Code":"AB","Name":"Alberta","Note":"Upsee knows of no plan with fixed hours for homes in Alberta. If yours has them, set them below; otherwise, use one price."},
+{"Code":"BC","Name":"British Columbia"},
+{"Code":"MB","Name":"Manitoba","Note":"Upsee knows of no plan with fixed hours for homes in Manitoba. If yours has them, set them below; otherwise, use one price."},
+{"Code":"NB","Name":"New Brunswick","Note":"Upsee knows of no plan with fixed hours for homes in New Brunswick. If yours has them, set them below; otherwise, use one price."},
+{"Code":"NL","Name":"Newfoundland and Labrador","Note":"Upsee knows of no plan with fixed hours for homes in Newfoundland and Labrador. If yours has them, set them below; otherwise, use one price."},
+{"Code":"NS","Name":"Nova Scotia"},
+{"Code":"NT","Name":"Northwest Territories","Note":"Upsee could not confirm a plan with fixed hours for homes in the Northwest Territories. If yours has them, set them below; otherwise, use one price."},
+{"Code":"NU","Name":"Nunavut","Note":"Upsee could not confirm a plan with fixed hours for homes in Nunavut. If yours has them, set them below; otherwise, use one price."},
+{"Code":"ON","Name":"Ontario"},
+{"Code":"PE","Name":"Prince Edward Island","Note":"Upsee could not confirm a plan with fixed hours for homes in Prince Edward Island. If yours has them, set them below; otherwise, use one price."},
+{"Code":"QC","Name":"Quebec","Note":"Upsee knows of no plan with fixed hours for homes in Quebec. If yours has them, set them below; otherwise, use one price."},
+{"Code":"SK","Name":"Saskatchewan","Note":"Upsee knows of no plan with fixed hours for homes in Saskatchewan. If yours has them, set them below; otherwise, use one price."},
+{"Code":"YT","Name":"Yukon","Note":"Upsee could not confirm a plan with fixed hours for homes in Yukon. If yours has them, set them below; otherwise, use one price."}
+],"Plans":[
+{"Id":"ca-on-tou","Region":"ON","Name":"Ontario time-of-use","Note":"Not for a contract with a retailer.","Source":"https://www.oeb.ca/consumer-information-and-protection/electricity-rates","Checked":"2026-12-28","Versions":[
+ {"From":"2026-11-01","PriceNames":["Off-peak","Mid-peak","On-peak"],"Seasons":[
+  {"Name":"Winter","From":"11-01","Weekday":[[0,7,0],[7,11,2],[11,17,1],[17,19,2],[19,24,0]],"Weekend":[[0,24,0]]},
+  {"Name":"Summer","From":"05-01","Weekday":[[0,7,0],[7,11,1],[11,17,2],[17,19,1],[19,24,0]],"Weekend":[[0,24,0]]}
+ ],"Holidays":["2026-01-01","2026-02-16","2026-04-03","2026-05-18","2026-07-01","2026-08-03","2026-09-07","2026-10-12","2026-12-25","2026-12-28","2027-01-01","2027-02-15","2027-03-26","2027-05-24","2027-07-01","2027-08-02","2027-09-06","2027-10-11","2027-12-27","2027-12-28"]}]},
+{"Id":"ca-on-ulo","Region":"ON","Name":"Ontario ultra-low overnight","Note":"Not for a contract with a retailer.","Source":"https://www.oeb.ca/consumer-information-and-protection/electricity-rates","Checked":"2026-12-28","Versions":[
+ {"From":"2026-11-01","PriceNames":["Ultra-low overnight","Weekend off-peak","Mid-peak","On-peak"],"Seasons":[
+  {"Name":"All year","From":"01-01","Weekday":[[0,7,0],[7,16,2],[16,21,3],[21,23,2],[23,24,0]],"Weekend":[[0,7,0],[7,23,1],[23,24,0]]}
+ ],"Holidays":["2026-01-01","2026-02-16","2026-04-03","2026-05-18","2026-07-01","2026-08-03","2026-09-07","2026-10-12","2026-12-25","2026-12-28","2027-01-01","2027-02-15","2027-03-26","2027-05-24","2027-07-01","2027-08-02","2027-09-06","2027-10-11","2027-12-27","2027-12-28"]}]},
+{"Id":"ca-bc-hydro-tod","Region":"BC","Company":"BC Hydro","Name":"Time-of-day","Checked":"2026-12-28","Versions":[
+ {"From":"2026-12-28","PriceNames":["Overnight","Off-peak","On-peak"],"Seasons":[
+  {"Name":"All year","From":"01-01","Weekday":[[0,7,0],[7,16,1],[16,21,2],[21,23,1],[23,24,0]]}
+ ],"Holidays":[]}]},
+{"Id":"ca-bc-fortis-tou","Region":"BC","Company":"FortisBC","Name":"Time-of-use (schedule 2A)","Closed":true,"Note":"Upsee does not have the holidays of this plan. If they have the weekend hours, add their dates.","Checked":"2026-12-28","Versions":[
+ {"From":"2026-12-28","PriceNames":["Off-peak","On-peak"],"Seasons":[
+  {"Name":"Summer","From":"07-01","Weekday":[[0,9,0],[9,11,1],[11,15,0],[15,23,1],[23,24,0]],"Weekend":[[0,24,0]]},
+  {"Name":"Other months","From":"09-01","Weekday":[[0,8,0],[8,13,1],[13,17,0],[17,22,1],[22,24,0]],"Weekend":[[0,24,0]]}
+ ],"Holidays":[]}]},
+{"Id":"ca-ns-tod","Region":"NS","Company":"Nova Scotia Power","Name":"Time-of-Day (electric heat storage)","Note":"Upsee does not have the holidays of this plan. If they have the weekend hours, add their dates.","Checked":"2026-12-28","Versions":[
+ {"From":"2026-12-28","PriceNames":["Off-peak","Mid-peak","On-peak"],"Seasons":[
+  {"Name":"Winter","From":"12-01","Weekday":[[0,7,0],[7,12,2],[12,16,1],[16,23,2],[23,24,0]],"Weekend":[[0,24,0]]},
+  {"Name":"Other months","From":"03-01","Weekday":[[0,7,0],[7,23,1],[23,24,0]],"Weekend":[[0,24,0]]}
+ ],"Holidays":[]}]},
+{"Id":"ca-ns-tou","Region":"NS","Company":"Nova Scotia Power","Name":"Time-of-Use pilot","Closed":true,"Note":"Upsee does not have the holidays of this plan. If they have the weekend hours, add their dates.","Checked":"2026-12-28","Versions":[
+ {"From":"2026-12-28","PriceNames":["Summer","Off-peak","Peak"],"Seasons":[
+  {"Name":"Winter","From":"11-01","Weekday":[[0,7,1],[7,11,2],[11,17,1],[17,21,2],[21,24,1]],"Weekend":[[0,24,1]]},
+  {"Name":"Summer","From":"04-01","Weekday":[[0,24,0]]}
+ ],"Holidays":[]}]}
+]},
+{"Code":"US","RegionLabel":"State","Regions":[
+{"Code":"AL","Name":"Alabama"},{"Code":"AK","Name":"Alaska"},{"Code":"AZ","Name":"Arizona"},{"Code":"AR","Name":"Arkansas"},{"Code":"CA","Name":"California"},{"Code":"CO","Name":"Colorado"},
+{"Code":"CT","Name":"Connecticut"},{"Code":"DE","Name":"Delaware"},{"Code":"DC","Name":"District of Columbia"},{"Code":"FL","Name":"Florida"},{"Code":"GA","Name":"Georgia"},{"Code":"HI","Name":"Hawaii"},
+{"Code":"ID","Name":"Idaho"},{"Code":"IL","Name":"Illinois"},{"Code":"IN","Name":"Indiana"},{"Code":"IA","Name":"Iowa"},{"Code":"KS","Name":"Kansas"},{"Code":"KY","Name":"Kentucky"},
+{"Code":"LA","Name":"Louisiana"},{"Code":"ME","Name":"Maine"},{"Code":"MD","Name":"Maryland"},{"Code":"MA","Name":"Massachusetts"},{"Code":"MI","Name":"Michigan"},{"Code":"MN","Name":"Minnesota"},
+{"Code":"MS","Name":"Mississippi"},{"Code":"MO","Name":"Missouri"},{"Code":"MT","Name":"Montana"},{"Code":"NE","Name":"Nebraska"},{"Code":"NV","Name":"Nevada"},{"Code":"NH","Name":"New Hampshire"},
+{"Code":"NJ","Name":"New Jersey"},{"Code":"NM","Name":"New Mexico"},{"Code":"NY","Name":"New York"},{"Code":"NC","Name":"North Carolina"},{"Code":"ND","Name":"North Dakota"},{"Code":"OH","Name":"Ohio"},
+{"Code":"OK","Name":"Oklahoma"},{"Code":"OR","Name":"Oregon"},{"Code":"PA","Name":"Pennsylvania"},{"Code":"RI","Name":"Rhode Island"},{"Code":"SC","Name":"South Carolina"},{"Code":"SD","Name":"South Dakota"},
+{"Code":"TN","Name":"Tennessee"},{"Code":"TX","Name":"Texas"},{"Code":"UT","Name":"Utah"},{"Code":"VT","Name":"Vermont"},{"Code":"VA","Name":"Virginia"},{"Code":"WA","Name":"Washington"},
+{"Code":"WV","Name":"West Virginia"},{"Code":"WI","Name":"Wisconsin"},{"Code":"WY","Name":"Wyoming"}
+],"Plans":[
+{"Id":"us-ca-sce-tou-d-4-9","Region":"CA","Company":"Southern California Edison","Name":"TOU-D-4-9PM","Source":"https://www.sce.com/residential/rates/Time-Of-Use-Residential-Rate-Plans","Checked":"2026-12-30","Versions":[
+ {"From":"2026-10-01","PriceNames":["Winter super-off-peak","Winter off-peak","Winter mid-peak","Summer off-peak","Summer mid-peak","Summer on-peak"],"Seasons":[
+  {"Name":"Summer","From":"06-01","Weekday":[[0,16,3],[16,21,5],[21,24,3]],"Weekend":[[0,16,3],[16,21,4],[21,24,3]]},
+  {"Name":"Winter","From":"10-01","Weekday":[[0,8,1],[8,16,0],[16,21,2],[21,24,1]]}
+ ],"Holidays":["2026-01-01","2026-02-16","2026-05-25","2026-07-04","2026-09-07","2026-11-11","2026-11-26","2026-12-25","2027-01-01","2027-02-15","2027-05-31","2027-07-05","2027-09-06","2027-11-11","2027-11-25","2027-12-25"]}]},
+{"Id":"us-ca-pge-e-tou-c","Region":"CA","Company":"Pacific Gas and Electric","Name":"E-TOU-C (Peak Pricing 4 to 9 p.m. Every Day)","Source":"https://www.pge.com/tariffs/assets/pdf/tariffbook/ELEC_SCHEDS_E-TOU-C.pdf","Checked":"2026-12-30","Versions":[
+ {"From":"2026-03-01","PriceNames":["Winter off-peak","Winter peak","Summer off-peak","Summer peak"],"Seasons":[
+  {"Name":"Summer","From":"06-01","Weekday":[[0,16,2],[16,21,3],[21,24,2]]},
+  {"Name":"Winter","From":"10-01","Weekday":[[0,16,0],[16,21,1],[21,24,0]]}
+ ],"Holidays":[]}]},
+{"Id":"us-mi-dte-tod-3-7","Region":"MI","Company":"DTE Electric","Name":"Time of Day 3 p.m. to 7 p.m.","Source":"https://www.dteenergy.com/content/dam/dteenergy/deg/website/common/service-and-price/rate-cards/DTEElectricRateBook.pdf","Checked":"2026-12-30","Versions":[
+ {"From":"2026-03-05","PriceNames":["October to May off-peak","October to May on-peak","June to September off-peak","June to September on-peak"],"Seasons":[
+  {"Name":"June to September","From":"06-01","Weekday":[[0,15,2],[15,19,3],[19,24,2]],"Weekend":[[0,24,2]]},
+  {"Name":"October to May","From":"10-01","Weekday":[[0,15,0],[15,19,1],[19,24,0]],"Weekend":[[0,24,0]]}
+ ],"Holidays":[]}]},
+{"Id":"us-mi-consumers-summer","Region":"MI","Company":"Consumers Energy","Name":"Summer Rate","Source":"https://www.consumersenergy.com/-/media/CE/Documents/rates/electric-rate-book.pdf","Checked":"2026-12-30","Versions":[
+ {"From":"2025-08-08","PriceNames":["October to May","Summer off-peak","Summer on-peak"],"Seasons":[
+  {"Name":"Summer","From":"06-01","Weekday":[[0,14,1],[14,19,2],[19,24,1]],"Weekend":[[0,24,1]]},
+  {"Name":"October to May","From":"10-01","Weekday":[[0,24,0]]}
+ ],"Holidays":[]}]},
+{"Id":"us-co-xcel-re-tou","Region":"CO","Company":"Xcel Energy","Name":"Time of Use (RE-TOU)","Note":"The holidays are those of 2026. Add the dates of later years yourself.","Source":"https://co.my.xcelenergy.com/customersupport/s/article/When-are-the-Time-of-Use-on-peak-and-off-peak-time-periods","Checked":"2026-12-30","Versions":[
+ {"From":"2025-11-01","PriceNames":["Winter off-peak","Winter on-peak","Summer off-peak","Summer on-peak"],"Seasons":[
+  {"Name":"Summer","From":"06-01","Weekday":[[0,17,2],[17,21,3],[21,24,2]],"Weekend":[[0,24,2]]},
+  {"Name":"Winter","From":"10-01","Weekday":[[0,17,0],[17,21,1],[21,24,0]],"Weekend":[[0,24,0]]}
+ ],"Holidays":["2026-01-01","2026-01-19","2026-02-16","2026-05-25","2026-06-19","2026-07-03","2026-09-07","2026-10-05","2026-11-11","2026-11-26","2026-12-25"]}]}
+]},
+{"Code":"AU","RegionLabel":"State","Regions":[
+{"Code":"ACT","Name":"Australian Capital Territory","Note":"Known plans in the Australian Capital Territory keep standard time all year, so their hours move when the clocks change. Upsee cannot follow that yet."},
+{"Code":"NSW","Name":"New South Wales"},
+{"Code":"NT","Name":"Northern Territory"},
+{"Code":"QLD","Name":"Queensland"},
+{"Code":"SA","Name":"South Australia"},
+{"Code":"TAS","Name":"Tasmania","Note":"Known plans in Tasmania keep standard time all year, so their hours move when the clocks change. Upsee cannot follow that yet."},
+{"Code":"VIC","Name":"Victoria"},
+{"Code":"WA","Name":"Western Australia"}
+],"Plans":[
+{"Id":"au-nsw-ausgrid-ea025","Region":"NSW","Company":"Ausgrid","Name":"Residential TOU (EA025)","Note":"Your retailer can have other hours. Check your bill.","Source":"https://www.ausgrid.com.au/your-energy-use/smarter-energy-use/understanding-network-tariffs/time-of-use-pricing","Checked":"2026-12-30","Versions":[
+ {"From":"2026-12-30","PriceNames":["Off-peak","Peak"],"Seasons":[
+  {"Name":"November to March","From":"11-01","Weekday":[[0,15,0],[15,21,1],[21,24,0]]},
+  {"Name":"April and May","From":"04-01","Weekday":[[0,24,0]]},
+  {"Name":"June to August","From":"06-01","Weekday":[[0,15,0],[15,21,1],[21,24,0]]},
+  {"Name":"September and October","From":"09-01","Weekday":[[0,24,0]]}
+ ],"Holidays":[]}]},
+{"Id":"au-nsw-endeavour-n71","Region":"NSW","Company":"Endeavour Energy","Name":"Residential Seasonal TOU (N71)","Note":"Public holidays in New South Wales have the weekend hours: add their dates. Your retailer can have other hours. Check your bill.","Source":"https://edge.sitecorecloud.io/endeavouren152b-endeavouren7772-production9ea5-b88d/media/Endeavour-Energy/Publications/Documents/NUOS-Price-List.pdf","Checked":"2026-12-30","Versions":[
+ {"From":"2026-07-01","PriceNames":["Solar Soak","Off Peak","Low-season Peak","High-season Peak"],"Seasons":[
+  {"Name":"High season","From":"11-01","Weekday":[[0,10,1],[10,14,0],[14,16,1],[16,20,3],[20,24,1]],"Weekend":[[0,10,1],[10,14,0],[14,24,1]]},
+  {"Name":"Low season","From":"04-01","Weekday":[[0,10,1],[10,14,0],[14,16,1],[16,20,2],[20,24,1]],"Weekend":[[0,10,1],[10,14,0],[14,24,1]]}
+ ],"Holidays":[]}]},
+{"Id":"au-nsw-essential-sun-soaker","Region":"NSW","Company":"Essential Energy","Name":"Sun Soaker (BLNRSS2)","Note":"In the Far West, the hours can depend on the meter. Your retailer can have other hours. Check your bill.","Source":"https://www.essentialenergy.com.au/-/media/Project/EssentialEnergy/Website/Files/Our-Network/PriceListAndExplanatoryNotes2026-27.pdf","Checked":"2026-12-30","Versions":[
+ {"From":"2026-07-01","PriceNames":["Off-peak","Peak"],"Seasons":[
+  {"Name":"All year","From":"01-01","Weekday":[[0,7,0],[7,10,1],[10,15,0],[15,22,1],[22,24,0]]}
+ ],"Holidays":[]}]},
+{"Id":"au-vic-three-period","Region":"VIC","Name":"Three-period time of use","Note":"Checked for CitiPower, Powercor, United Energy, and Jemena, not for AusNet. Your retailer can have other hours. Check your bill.","Source":"https://www.esc.vic.gov.au/sites/default/files/documents/Victorian%20Default%20Offer%202026-27%20Price%20Determination.pdf","Checked":"2026-12-30","Versions":[
+ {"From":"2026-07-01","PriceNames":["Solar soak","Off-peak","Peak"],"Seasons":[
+  {"Name":"All year","From":"01-01","Weekday":[[0,11,1],[11,16,0],[16,21,2],[21,24,1]]}
+ ],"Holidays":[]}]}
+]},
+{"Code":"GB","Regions":[
+],"Plans":[
+{"Id":"gb-octopus-intelligent-go","Company":"Octopus Energy","Name":"Intelligent Octopus Go","Note":"Cheaper hours that the company adds to charge a car are not counted.","Source":"https://octopus.energy/smart/intelligent-octopus-go/","Checked":"2026-12-30","Versions":[
+ {"From":"2026-12-30","PriceNames":["Off-peak","Day rate"],"Seasons":[
+  {"Name":"All year","From":"01-01","Weekday":[[0,5.5,0],[5.5,23.5,1],[23.5,24,0]]}
+ ],"Holidays":[]}]},
+{"Id":"gb-british-gas-ev-power","Company":"British Gas","Name":"EV Power","Source":"https://www.britishgas.co.uk/energy/ev-tariff.html","Checked":"2026-12-30","Versions":[
+ {"From":"2026-12-30","PriceNames":["Off-peak","Daytime rate"],"Seasons":[
+  {"Name":"All year","From":"01-01","Weekday":[[0,5,0],[5,24,1]]}
+ ],"Holidays":[]}]},
+{"Id":"gb-eon-next-drive","Company":"E.ON Next","Name":"Next Drive","Note":"The company confirms your off-peak hours by e-mail. Check that they are the same.","Source":"https://www.eonnext.com/tariffs/next-drive","Checked":"2026-12-30","Versions":[
+ {"From":"2026-12-01","PriceNames":["Off peak","Peak"],"Seasons":[
+  {"Name":"All year","From":"01-01","Weekday":[[0,6,0],[6,24,1]]}
+ ],"Holidays":[]}]}
+]},
+{"Code":"NZ","Regions":[
+],"Plans":[
+{"Id":"nz-mercury-flex","Company":"Mercury","Name":"Flex Rates","Source":"https://www.mercury.co.nz/electricity/flex-rates","Checked":"2026-12-30","Versions":[
+ {"From":"2026-06-23","PriceNames":["Off-peak","Peak"],"Seasons":[
+  {"Name":"All year","From":"01-01","Weekday":[[0,7,0],[7,11,1],[11,17,0],[17,21.5,1],[21.5,24,0]]}
+ ],"Holidays":[]}]},
+{"Id":"nz-genesis-day-night","Company":"Genesis Energy","Name":"Time-varied pricing (day and night)","Note":"The EVHome plan has the same hours.","Source":"https://www.genesisenergy.co.nz/help/faqs/time-varied-pricing","Checked":"2026-12-30","Versions":[
+ {"From":"2026-12-30","PriceNames":["Night","Day"],"Seasons":[
+  {"Name":"All year","From":"01-01","Weekday":[[0,7,0],[7,21,1],[21,24,0]]}
+ ],"Holidays":[]}]},
+{"Id":"nz-contact-good-nights","Company":"Contact Energy","Name":"Good Nights","Note":"With a plan from before December 5, 2024, weekends have the free hours too.","Source":"https://contact.co.nz/personal/all-plans/good-nights","Checked":"2026-12-30","Versions":[
+ {"From":"2024-12-05","PriceNames":["Free Period","Standard rate"],"Seasons":[
+  {"Name":"All year","From":"01-01","Weekday":[[0,21,1],[21,24,0]],"Weekend":[[0,24,1]]}
+ ],"Holidays":[]}]}
+]}
+]}
