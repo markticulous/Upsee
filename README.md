@@ -4,7 +4,7 @@
 
 <p align="center"><img src="images/overview.webp" alt="The Upsee window on its Overview page: the UPS is on mains, with its load, runtime, charge, and voltages, a graph of the load, the last outage, and the devices on the battery outlets" width="560"></p>
 
-> **Public beta (0.9.0).** This is the first public version, and it has been tried on one UPS model only. If something does not work the way you expect, please [open an issue](https://github.com/markticulous/Upsee/issues).
+> **Tried on one UPS model so far.** If something does not work the way you expect, please [open an issue](https://github.com/markticulous/Upsee/issues).
 
 ## Which UPSes
 
@@ -31,7 +31,7 @@ Upsee updates itself. It looks once a day, installs when none of its windows are
 
 - **Overview:** on mains or on battery, load, runtime, charge, and voltages, with a live graph of the load.
 - **Outage history:** when each outage, voltage boost, and overload happened, how long it lasted, and how it ended.
-- **Energy and cost:** graphs of load and input voltage by day, week, month, or year, the energy used (an estimate), and its cost when you enter your price per kWh.
+- **Energy and cost:** graphs of load and input voltage by day, week, month, or year, the energy used (an estimate), and its cost at your price per kWh, or at your own prices by time of day and season. Hours of known electricity plans in Canada, the United States, the United Kingdom, Australia, and New Zealand can be filled in for you; you type the prices from your bill.
 - **Battery age:** enter the day the battery was fitted to see its age, and how much charge each longer outage used.
 - **Notices** when the power fails and comes back, when the battery is low, and when the UPS is overloaded or disconnected.
 - **Battery low:** the tray icon blinks faster as the charge falls, and a voice says so. You can turn the voice off.
@@ -52,7 +52,7 @@ The battery warning uses the voices that come with Windows, in your Windows disp
 ## Your privacy
 
 - Your settings and history stay on your PC. There is no Upsee account or cloud.
-- No tracking, no analytics. The network is used only to check for updates, to open pages when you click for them, and to confirm your support on Ko-fi if you ask for that.
+- No tracking, no analytics. The network is used only to check for updates, to get the newest list of known electricity plans (the same file for everyone, so it says nothing about you), to open pages when you click for them, and to confirm your support on Ko-fi if you ask for that.
 
 ## Support Upsee
 
